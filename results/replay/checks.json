@@ -1,0 +1,14 @@
+{
+  "history_differences": 0,
+  "reference_differences": 0,
+  "custom_prediction_differences": 0,
+  "history_compared": 276,
+  "reference_compared": 276,
+  "custom_predictions": 108,
+  "concrete_course": 23,
+  "concrete_custom": 36,
+  "cpp_cli_agreements": 396,
+  "distinct_sites": 84,
+  "completed_program_configurations": 384,
+  "timed_batches": 576
+}

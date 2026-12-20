@@ -1,0 +1,115 @@
+$ ./tmp/build/vendor/fdulang/fdulang_interprocedural_tests
+PASS hooks/context_k0
+PASS hooks/context_k1
+PASS hooks/context_k2
+PASS hooks/interval/bind_repeated_and_constant_arguments
+PASS hooks/interval/entry_merge_contains_both_inputs
+PASS hooks/interval/summary_merge_contains_both_inputs
+PASS interval/main_abort
+PASS interval/constant_parameter_and_return
+PASS interval/computed_return
+PASS interval/implicit_zero_return
+PASS interval/callee_halt_stops_caller
+PASS interval/callee_abort_stops_caller
+PASS interval/endless_recursion_has_no_return
+PASS interval/only_reached_calls_create_callees
+PASS interval/call_expression_execution_order
+PASS interval/callee_local_namespace_and_value_parameters
+PASS interval/multiple_return_sites
+PASS interval/return_summary_is_convex
+PASS interval/distinct_static_call_sites
+PASS interval/two_levels_separate_shared_inner_call
+PASS interval/context_precision_keeps_real_abort
+PASS interval/call_site_ids_are_global
+PASS interval/return_restores_full_caller_context
+PASS interval/existing_summary_reaches_new_caller
+PASS interval/summary_growth_revisits_earlier_caller
+PASS interval/recursive_base_return_wakes_callers
+PASS interval/mutual_recursion
+PASS interval/recursive_abort_without_normal_return
+PASS interval/explicit_main_call_returns_to_its_caller
+PASS interval/input_overwrites_only_callee_parameter
+PASS interval/overflowing_return_is_not_normal_return
+PASS interval/recursive_entry_widening
+PASS interval/recursive_return_summary_widening
+PASS interval/iteration_resource_limit_is_failure
+PASS interval/context_resource_limit_is_failure
+PASS interval/disabled_limits
+PASS interval/deterministic_fixed_point
+PASS interval/scalar_return_boundary
+PASS hooks/octagon/bind_repeated_and_constant_arguments
+PASS hooks/octagon/entry_merge_contains_both_inputs
+PASS hooks/octagon/summary_merge_contains_both_inputs
+PASS octagon/main_abort
+PASS octagon/constant_parameter_and_return
+PASS octagon/computed_return
+PASS octagon/implicit_zero_return
+PASS octagon/callee_halt_stops_caller
+PASS octagon/callee_abort_stops_caller
+PASS octagon/endless_recursion_has_no_return
+PASS octagon/only_reached_calls_create_callees
+PASS octagon/call_expression_execution_order
+PASS octagon/callee_local_namespace_and_value_parameters
+PASS octagon/multiple_return_sites
+PASS octagon/return_summary_is_convex
+PASS octagon/distinct_static_call_sites
+PASS octagon/two_levels_separate_shared_inner_call
+PASS octagon/context_precision_keeps_real_abort
+PASS octagon/call_site_ids_are_global
+PASS octagon/return_restores_full_caller_context
+PASS octagon/existing_summary_reaches_new_caller
+PASS octagon/summary_growth_revisits_earlier_caller
+PASS octagon/recursive_base_return_wakes_callers
+PASS octagon/mutual_recursion
+PASS octagon/recursive_abort_without_normal_return
+PASS octagon/explicit_main_call_returns_to_its_caller
+PASS octagon/input_overwrites_only_callee_parameter
+PASS octagon/overflowing_return_is_not_normal_return
+PASS octagon/recursive_entry_widening
+PASS octagon/recursive_return_summary_widening
+PASS octagon/iteration_resource_limit_is_failure
+PASS octagon/context_resource_limit_is_failure
+PASS octagon/disabled_limits
+PASS octagon/deterministic_fixed_point
+PASS octagon/scalar_return_boundary
+PASS bridge/interval_embed_reorders_and_extends
+PASS bridge/embed_preserves_bottom
+PASS bridge/octagon_embed_preserves_relations
+PASS bridge/interval_return_preserves_other_locals
+PASS bridge/octagon_return_preserves_unrelated_relations
+PASS bridge/octagon_return_forgets_target_relations
+PASS bridge/bottom_return_has_no_continuation
+PASS relations/duplicate_arguments
+PASS relations/sum_arguments
+PASS relations/reordered_arguments
+PASS relations/expression_arguments
+PASS relations/caller_relation_survives_call
+Interprocedural unit tests: 85, passed: 85, failed: 0
+Test project ./tmp/build
+    Start  3: labs.inter_context_unit
+1/8 Test  #3: labs.inter_context_unit ..........   Passed    0.00 sec
+    Start  4: labs.inter_interval_unit
+2/8 Test  #4: labs.inter_interval_unit .........   Passed    0.00 sec
+    Start  5: labs.inter_octagon_unit
+3/8 Test  #5: labs.inter_octagon_unit ..........   Passed    0.00 sec
+    Start  6: labs.inter_bottom_embed_unit
+4/8 Test  #6: labs.inter_bottom_embed_unit .....   Passed    0.00 sec
+    Start  7: labs.inter_bottom_return_unit
+5/8 Test  #7: labs.inter_bottom_return_unit ....   Passed    0.00 sec
+    Start  8: labs.inter_relations_unit
+6/8 Test  #8: labs.inter_relations_unit ........   Passed    0.00 sec
+    Start 10: labs.inter_interval_cli
+7/8 Test #10: labs.inter_interval_cli ..........   Passed    0.47 sec
+    Start 12: labs.inter_octagon_cli
+8/8 Test #12: labs.inter_octagon_cli ...........   Passed    0.10 sec
+
+100% tests passed out of 8
+
+Label Time Summary:
+lab3-comparison    =   0.01 sec*proc (3 tests)
+lab3-context       =   0.00 sec*proc (1 test)
+lab3-interval      =   0.47 sec*proc (2 tests)
+lab3-octagon       =   0.10 sec*proc (2 tests)
+labs               =   0.58 sec*proc (8 tests)
+
+Total Test time (real) =   0.60 sec

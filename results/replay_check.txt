@@ -1,0 +1,16 @@
+{'history_differences': 0, 'reference_differences': 0, 'custom_prediction_differences': 0, 'history_compared': 276, 'reference_compared': 276, 'custom_predictions': 108, 'concrete_course': 23, 'concrete_custom': 36, 'cpp_cli_agreements': 396, 'distinct_sites': 84, 'completed_program_configurations': 384, 'timed_batches': 576}
+Archived tables and frozen inputs verified.
+{'history_differences': 0, 'reference_differences': 0, 'custom_prediction_differences': 0, 'history_compared': 276, 'reference_compared': 276, 'custom_predictions': 108, 'concrete_course': 23, 'concrete_custom': 36, 'cpp_cli_agreements': 396, 'distinct_sites': 84, 'completed_program_configurations': 384, 'timed_batches': 576}
+Replay agrees on alarms, counts, checks and executions. Times may differ.
+course I0  archived   257.64 us   replay   257.76 us
+course I1  archived   273.84 us   replay   276.34 us
+course I2  archived   283.91 us   replay   287.50 us
+course O0  archived   726.42 us   replay   744.54 us
+course O1  archived   744.08 us   replay   752.48 us
+course O2  archived   728.32 us   replay   727.02 us
+custom I0  archived   217.84 us   replay   219.76 us
+custom I1  archived   242.86 us   replay   244.46 us
+custom I2  archived   254.29 us   replay   255.86 us
+custom O0  archived  1824.75 us   replay  1842.20 us
+custom O1  archived  1816.15 us   replay  1824.41 us
+custom O2  archived  1783.05 us   replay  1790.64 us

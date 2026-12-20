@@ -1,0 +1,14 @@
+{
+  "programs": 104,
+  "sites": 124,
+  "reachable": 41,
+  "concrete_executions": 135,
+  "program_configurations": 1040,
+  "standard_cli_agreements": 832,
+  "phase1_agreements": 384,
+  "predictions": 580,
+  "prediction_differences": 0,
+  "fanout_context_checks": 40,
+  "batches": 1800,
+  "false_negatives_across_configurations": 0
+}

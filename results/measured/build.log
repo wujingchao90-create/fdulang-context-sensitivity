@@ -1,0 +1,34 @@
+$ cmake -S . -B ./tmp/build -DCMAKE_BUILD_TYPE=Release -DPython3_EXECUTABLE=../.venv/bin/python3 -DCMAKE_OSX_SYSROOT=/Library/Developer/CommandLineTools/SDKs/MacOSX15.4.sdk
+-- The CXX compiler identification is AppleClang 21.0.0.21000101
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.5s)
+-- Generating done (0.1s)
+-- Build files have been written to: ./tmp/build
+$ cmake --build ./tmp/build --target fdulang fdulang_interprocedural_tests bench --parallel 2
+[ 15%] Building CXX object vendor/fdulang/CMakeFiles/fdulang_core.dir/src/ir.cpp.o
+[ 15%] Building CXX object vendor/fdulang/CMakeFiles/fdulang_core.dir/src/frontend.cpp.o
+[ 23%] Building CXX object vendor/fdulang/CMakeFiles/fdulang_core.dir/src/runtime.cpp.o
+[ 30%] Building CXX object vendor/fdulang/CMakeFiles/fdulang_core.dir/src/analysis.cpp.o
+[ 38%] Building CXX object vendor/fdulang/CMakeFiles/fdulang_core.dir/src/interprocedural.cpp.o
+[ 46%] Building CXX object vendor/fdulang/CMakeFiles/fdulang_core.dir/src/domains/interval_support.cpp.o
+[ 53%] Building CXX object vendor/fdulang/CMakeFiles/fdulang_core.dir/src/domains/octagon_support.cpp.o
+[ 61%] Building CXX object vendor/fdulang/CMakeFiles/fdulang_core.dir/src/labs/lab1_interval.cpp.o
+[ 69%] Building CXX object vendor/fdulang/CMakeFiles/fdulang_core.dir/src/labs/lab2_octagon.cpp.o
+[ 76%] Building CXX object vendor/fdulang/CMakeFiles/fdulang_core.dir/src/labs/lab3_context.cpp.o
+[ 84%] Linking CXX static library libfdulang_core.a
+[ 84%] Built target fdulang_core
+[ 92%] Building CXX object vendor/fdulang/CMakeFiles/fdulang.dir/src/main.cpp.o
+[100%] Linking CXX executable fdulang
+[100%] Built target fdulang
+[ 84%] Built target fdulang_core
+[ 92%] Building CXX object vendor/fdulang/CMakeFiles/fdulang_interprocedural_tests.dir/tests/labs/interprocedural_unit.cpp.o
+[100%] Linking CXX executable fdulang_interprocedural_tests
+[100%] Built target fdulang_interprocedural_tests
+[ 84%] Built target fdulang_core
+[ 92%] Building CXX object CMakeFiles/bench.dir/scripts/bench.cpp.o
+[100%] Linking CXX executable bench
+[100%] Built target bench

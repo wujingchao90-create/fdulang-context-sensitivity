@@ -1,0 +1,1243 @@
+{
+  "format_version": 1,
+  "kind": "fdulang-lab-evaluation",
+  "suite": "custom",
+  "manifest_sha256": "d47cd2db0363d4252cdbac1d73358ad075f8feeace4dcd412284f7e70ece9581",
+  "config": {
+    "domain": "octagon",
+    "mode": "inter",
+    "widen_delay": 2,
+    "max_iterations": 1000000,
+    "solver_version": "inter-v1",
+    "k": 2,
+    "max_contexts": 10000,
+    "domain_version": "octagon-v1",
+    "max_variables": 128
+  },
+  "implementations": [
+    "student"
+  ],
+  "complete": true,
+  "cases_total": 18,
+  "cases_completed": 18,
+  "cases_failed": 0,
+  "metric_scope": "all_cases",
+  "confusion": {
+    "TP": 6,
+    "FP": 2,
+    "TN": 10,
+    "FN": 0
+  },
+  "metrics": {
+    "accuracy": 0.8888888888888888,
+    "precision": 0.75,
+    "recall": 1.0,
+    "fpr": 0.16666666666666666,
+    "fnr": 0.0,
+    "f1": 0.8571428571428571
+  },
+  "exact_truth_cases": 16,
+  "exact_truth_case_rate": 0.8888888888888888,
+  "reference_comparison": false,
+  "reference_mismatches": null,
+  "reference_match_case_rate": null,
+  "witnesses_verified": 0,
+  "cases": [
+    {
+      "id": "u0_s2_d1",
+      "source": "u0_s2_d1.fdulang",
+      "source_sha256": "c17f3c46b3d8fed221b47a6347fee525a92dda1e133687e421ce125f14fd02be",
+      "status": "success",
+      "may_abort": [],
+      "truth": [],
+      "confusion": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 1,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "fnr": null,
+        "f1": null
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u0_s2_d1.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [],
+        "stats": {
+          "iterations": 34,
+          "joins": 33,
+          "widenings": 0,
+          "functions": 2,
+          "widening_points": 0,
+          "contexts": 3,
+          "summary_updates": 2,
+          "dependency_notifications": 2
+        }
+      }
+    },
+    {
+      "id": "u0_s2_d2",
+      "source": "u0_s2_d2.fdulang",
+      "source_sha256": "f9d93fcca8ddee84b0639fd71599a5c1daf17d1a5279573e7bf9fe63c5bc44a7",
+      "status": "success",
+      "may_abort": [],
+      "truth": [],
+      "confusion": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 1,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "fnr": null,
+        "f1": null
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u0_s2_d2.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [],
+        "stats": {
+          "iterations": 42,
+          "joins": 41,
+          "widenings": 0,
+          "functions": 3,
+          "widening_points": 0,
+          "contexts": 5,
+          "summary_updates": 4,
+          "dependency_notifications": 4
+        }
+      }
+    },
+    {
+      "id": "u0_s2_d3",
+      "source": "u0_s2_d3.fdulang",
+      "source_sha256": "eb33c8ea42eb121e61731412d59416af7208b05bdf0d3f7991ac78ff19f3ee9d",
+      "status": "success",
+      "may_abort": [],
+      "truth": [],
+      "confusion": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 1,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "fnr": null,
+        "f1": null
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u0_s2_d3.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [],
+        "stats": {
+          "iterations": 49,
+          "joins": 48,
+          "widenings": 0,
+          "functions": 4,
+          "widening_points": 0,
+          "contexts": 6,
+          "summary_updates": 5,
+          "dependency_notifications": 5
+        }
+      }
+    },
+    {
+      "id": "u0_s4_d1",
+      "source": "u0_s4_d1.fdulang",
+      "source_sha256": "f5cac1bcd7971fbd66a74a4370a59f47b20bbe46f1d08f68cb9032bd0269add2",
+      "status": "success",
+      "may_abort": [],
+      "truth": [],
+      "confusion": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 1,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "fnr": null,
+        "f1": null
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u0_s4_d1.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [],
+        "stats": {
+          "iterations": 34,
+          "joins": 33,
+          "widenings": 0,
+          "functions": 2,
+          "widening_points": 0,
+          "contexts": 3,
+          "summary_updates": 2,
+          "dependency_notifications": 2
+        }
+      }
+    },
+    {
+      "id": "u0_s4_d2",
+      "source": "u0_s4_d2.fdulang",
+      "source_sha256": "e974172b75de6c93db2186d9910d7f6699f59248bb9ed0672d468d0461538723",
+      "status": "success",
+      "may_abort": [],
+      "truth": [],
+      "confusion": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 1,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "fnr": null,
+        "f1": null
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u0_s4_d2.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [],
+        "stats": {
+          "iterations": 42,
+          "joins": 41,
+          "widenings": 0,
+          "functions": 3,
+          "widening_points": 0,
+          "contexts": 5,
+          "summary_updates": 4,
+          "dependency_notifications": 4
+        }
+      }
+    },
+    {
+      "id": "u0_s4_d3",
+      "source": "u0_s4_d3.fdulang",
+      "source_sha256": "01c3fd309de7a2258a4b2f7a2ca3ff94dd5a51dfb31de9d6347a7a3576847209",
+      "status": "success",
+      "may_abort": [
+        "A1"
+      ],
+      "truth": [],
+      "confusion": {
+        "TP": 0,
+        "FP": 1,
+        "TN": 0,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 0.0,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 1.0,
+        "fnr": null,
+        "f1": 0.0
+      },
+      "exact_truth": false,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u0_s4_d3.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [
+          "A1"
+        ],
+        "stats": {
+          "iterations": 51,
+          "joins": 50,
+          "widenings": 0,
+          "functions": 4,
+          "widening_points": 0,
+          "contexts": 6,
+          "summary_updates": 5,
+          "dependency_notifications": 5
+        }
+      }
+    },
+    {
+      "id": "u0_s3_d1",
+      "source": "u0_s3_d1.fdulang",
+      "source_sha256": "3399fe74f2f14cd02e4f4ae671d4a92d192e08158dca2072fb4e5aef74b7db0b",
+      "status": "success",
+      "may_abort": [
+        "A1"
+      ],
+      "truth": [
+        "A1"
+      ],
+      "confusion": {
+        "TP": 1,
+        "FP": 0,
+        "TN": 0,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "fnr": 0.0,
+        "f1": 1.0
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u0_s3_d1.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [
+          "A1"
+        ],
+        "stats": {
+          "iterations": 31,
+          "joins": 30,
+          "widenings": 0,
+          "functions": 2,
+          "widening_points": 0,
+          "contexts": 3,
+          "summary_updates": 1,
+          "dependency_notifications": 1
+        }
+      }
+    },
+    {
+      "id": "u0_s3_d2",
+      "source": "u0_s3_d2.fdulang",
+      "source_sha256": "036c1ebb6dbe85fde729f2b0f8b9251da443b111ff07b84be054e38d0bff4a40",
+      "status": "success",
+      "may_abort": [
+        "A1"
+      ],
+      "truth": [
+        "A1"
+      ],
+      "confusion": {
+        "TP": 1,
+        "FP": 0,
+        "TN": 0,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "fnr": 0.0,
+        "f1": 1.0
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u0_s3_d2.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [
+          "A1"
+        ],
+        "stats": {
+          "iterations": 37,
+          "joins": 36,
+          "widenings": 0,
+          "functions": 3,
+          "widening_points": 0,
+          "contexts": 5,
+          "summary_updates": 2,
+          "dependency_notifications": 2
+        }
+      }
+    },
+    {
+      "id": "u0_s3_d3",
+      "source": "u0_s3_d3.fdulang",
+      "source_sha256": "ac071e4ddd7ffdf3e5f2bfb59f87aa64343c0e3720513ab0b772c44c0ac8a10b",
+      "status": "success",
+      "may_abort": [
+        "A1"
+      ],
+      "truth": [
+        "A1"
+      ],
+      "confusion": {
+        "TP": 1,
+        "FP": 0,
+        "TN": 0,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "fnr": 0.0,
+        "f1": 1.0
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u0_s3_d3.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [
+          "A1"
+        ],
+        "stats": {
+          "iterations": 51,
+          "joins": 50,
+          "widenings": 0,
+          "functions": 4,
+          "widening_points": 0,
+          "contexts": 6,
+          "summary_updates": 5,
+          "dependency_notifications": 5
+        }
+      }
+    },
+    {
+      "id": "u2_s2_d1",
+      "source": "u2_s2_d1.fdulang",
+      "source_sha256": "97f32159a85b0189173bc8bb117a44b61b75a07a890b6f707a015b60f1be3358",
+      "status": "success",
+      "may_abort": [],
+      "truth": [],
+      "confusion": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 1,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "fnr": null,
+        "f1": null
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u2_s2_d1.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [],
+        "stats": {
+          "iterations": 34,
+          "joins": 33,
+          "widenings": 0,
+          "functions": 2,
+          "widening_points": 0,
+          "contexts": 3,
+          "summary_updates": 2,
+          "dependency_notifications": 2
+        }
+      }
+    },
+    {
+      "id": "u2_s2_d2",
+      "source": "u2_s2_d2.fdulang",
+      "source_sha256": "f8236ed3660344fb496cad3b3c1bfff0b8ff4e82b32252a312ff29a447b8613d",
+      "status": "success",
+      "may_abort": [],
+      "truth": [],
+      "confusion": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 1,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "fnr": null,
+        "f1": null
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u2_s2_d2.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [],
+        "stats": {
+          "iterations": 42,
+          "joins": 41,
+          "widenings": 0,
+          "functions": 3,
+          "widening_points": 0,
+          "contexts": 5,
+          "summary_updates": 4,
+          "dependency_notifications": 4
+        }
+      }
+    },
+    {
+      "id": "u2_s2_d3",
+      "source": "u2_s2_d3.fdulang",
+      "source_sha256": "61402cba24e175bd1e68dce4804dfb081b744ce1bcba54f8c49b4b4fb87b9990",
+      "status": "success",
+      "may_abort": [],
+      "truth": [],
+      "confusion": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 1,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "fnr": null,
+        "f1": null
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u2_s2_d3.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [],
+        "stats": {
+          "iterations": 44,
+          "joins": 43,
+          "widenings": 0,
+          "functions": 4,
+          "widening_points": 0,
+          "contexts": 6,
+          "summary_updates": 5,
+          "dependency_notifications": 5
+        }
+      }
+    },
+    {
+      "id": "u2_s4_d1",
+      "source": "u2_s4_d1.fdulang",
+      "source_sha256": "72cea2f034004cfa2ab1bf8ef079e2102a8c168f6c2ee5895c96e749b0655e23",
+      "status": "success",
+      "may_abort": [],
+      "truth": [],
+      "confusion": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 1,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "fnr": null,
+        "f1": null
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u2_s4_d1.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [],
+        "stats": {
+          "iterations": 34,
+          "joins": 33,
+          "widenings": 0,
+          "functions": 2,
+          "widening_points": 0,
+          "contexts": 3,
+          "summary_updates": 2,
+          "dependency_notifications": 2
+        }
+      }
+    },
+    {
+      "id": "u2_s4_d2",
+      "source": "u2_s4_d2.fdulang",
+      "source_sha256": "f52ae26dca9c3727e57e752e472d2a5237e62646a2850773fbdf1ead59be5e51",
+      "status": "success",
+      "may_abort": [],
+      "truth": [],
+      "confusion": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 1,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "fnr": null,
+        "f1": null
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u2_s4_d2.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [],
+        "stats": {
+          "iterations": 42,
+          "joins": 41,
+          "widenings": 0,
+          "functions": 3,
+          "widening_points": 0,
+          "contexts": 5,
+          "summary_updates": 4,
+          "dependency_notifications": 4
+        }
+      }
+    },
+    {
+      "id": "u2_s4_d3",
+      "source": "u2_s4_d3.fdulang",
+      "source_sha256": "9f1f71f94c78bc7326b6f3ee53c035a30ae0ec1db659b58ddfd04ec1f8df6b85",
+      "status": "success",
+      "may_abort": [
+        "A1"
+      ],
+      "truth": [],
+      "confusion": {
+        "TP": 0,
+        "FP": 1,
+        "TN": 0,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 0.0,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 1.0,
+        "fnr": null,
+        "f1": 0.0
+      },
+      "exact_truth": false,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u2_s4_d3.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [
+          "A1"
+        ],
+        "stats": {
+          "iterations": 51,
+          "joins": 50,
+          "widenings": 0,
+          "functions": 4,
+          "widening_points": 0,
+          "contexts": 6,
+          "summary_updates": 5,
+          "dependency_notifications": 5
+        }
+      }
+    },
+    {
+      "id": "u2_s3_d1",
+      "source": "u2_s3_d1.fdulang",
+      "source_sha256": "2233f0eeae035bf66939d3e5cac467ffda92f92f9eefc8d6e268f60fb6975ea5",
+      "status": "success",
+      "may_abort": [
+        "A1"
+      ],
+      "truth": [
+        "A1"
+      ],
+      "confusion": {
+        "TP": 1,
+        "FP": 0,
+        "TN": 0,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "fnr": 0.0,
+        "f1": 1.0
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u2_s3_d1.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [
+          "A1"
+        ],
+        "stats": {
+          "iterations": 31,
+          "joins": 30,
+          "widenings": 0,
+          "functions": 2,
+          "widening_points": 0,
+          "contexts": 3,
+          "summary_updates": 1,
+          "dependency_notifications": 1
+        }
+      }
+    },
+    {
+      "id": "u2_s3_d2",
+      "source": "u2_s3_d2.fdulang",
+      "source_sha256": "5a48b65073377c0963f85483c71a6bbfab5fb165fac6d2c8d072af795924b08e",
+      "status": "success",
+      "may_abort": [
+        "A1"
+      ],
+      "truth": [
+        "A1"
+      ],
+      "confusion": {
+        "TP": 1,
+        "FP": 0,
+        "TN": 0,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "fnr": 0.0,
+        "f1": 1.0
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u2_s3_d2.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [
+          "A1"
+        ],
+        "stats": {
+          "iterations": 37,
+          "joins": 36,
+          "widenings": 0,
+          "functions": 3,
+          "widening_points": 0,
+          "contexts": 5,
+          "summary_updates": 2,
+          "dependency_notifications": 2
+        }
+      }
+    },
+    {
+      "id": "u2_s3_d3",
+      "source": "u2_s3_d3.fdulang",
+      "source_sha256": "e19ef5cbb5dfa0e61896161753666af7a82f336a147ae644f4e1b65bb15bd341",
+      "status": "success",
+      "may_abort": [
+        "A1"
+      ],
+      "truth": [
+        "A1"
+      ],
+      "confusion": {
+        "TP": 1,
+        "FP": 0,
+        "TN": 0,
+        "FN": 0
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "fnr": 0.0,
+        "f1": 1.0
+      },
+      "exact_truth": true,
+      "witnesses_verified": 0,
+      "analysis": {
+        "format_version": 1,
+        "status": "success",
+        "source": "u2_s3_d3.fdulang",
+        "code": "ok",
+        "config": {
+          "domain": "octagon",
+          "mode": "inter",
+          "solver_version": "inter-v1",
+          "implementation": "student",
+          "widen_delay": 2,
+          "max_iterations": 1000000,
+          "k": 2,
+          "max_contexts": 10000,
+          "domain_version": "octagon-v1",
+          "max_variables": 128
+        },
+        "abort_sites": [
+          {
+            "id": "A1",
+            "function": "probe",
+            "location": {
+              "offset": 39,
+              "line": 2,
+              "column": 23
+            }
+          }
+        ],
+        "may_abort": [
+          "A1"
+        ],
+        "stats": {
+          "iterations": 50,
+          "joins": 49,
+          "widenings": 0,
+          "functions": 4,
+          "widening_points": 0,
+          "contexts": 6,
+          "summary_updates": 5,
+          "dependency_notifications": 5
+        }
+      }
+    }
+  ]
+}
