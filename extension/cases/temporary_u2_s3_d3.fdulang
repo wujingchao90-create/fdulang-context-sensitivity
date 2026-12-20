@@ -1,0 +1,24 @@
+fn probe(x, y) {
+    let z = x + y;
+    if (z == 3) { abort; }
+    return 0;
+}
+
+fn relay1(x, y) {
+    return probe(x, y);
+}
+
+fn relay2(x, y) {
+    return relay1(x, y);
+}
+
+fn main() {
+    let t = 0;
+    input(t);
+    if (t < 0) { halt; }
+    if (t > 2) { halt; }
+    let b = 2 - t;
+    relay2(t, 2 - t);
+    relay2(b, 3 - b);
+    halt;
+}

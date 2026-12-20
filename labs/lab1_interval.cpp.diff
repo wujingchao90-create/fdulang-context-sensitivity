@@ -1,0 +1,144 @@
+a2 1
+#include <stdexcept>
+a4 1
+namespace {
+a5 31
+// Metadata bounds may span int64. Test order before computing bound +/- 1.
+Interval filter_bound(Interval value, CompareOp op, std::int64_t bound) {
+    switch (op) {
+    case CompareOp::Less:
+        if (bound <= value.lower) return {1, 0};
+        if (bound <= value.upper) value.upper = bound - 1;
+        break;
+    case CompareOp::LessEqual:
+        value.upper = std::min(value.upper, bound);
+        break;
+    case CompareOp::Greater:
+        if (bound >= value.upper) return {1, 0};
+        if (bound >= value.lower) value.lower = bound + 1;
+        break;
+    case CompareOp::GreaterEqual:
+        value.lower = std::max(value.lower, bound);
+        break;
+    case CompareOp::Equal:
+        value = intersect_ranges(value, {bound, bound});
+        break;
+    case CompareOp::NotEqual:
+        // A single interval cannot exclude an interior point.
+        if (value.lower == bound) ++value.lower;
+        if (value.upper == bound) --value.upper;
+        break;
+    }
+    return value;
+}
+
+} // namespace
+
+d8 5
+a12 1
+    if (rhs.bottom_) return;
+d14 1
+a14 4
+    for (std::size_t i = 0; i < size(); ++i) {
+        values_[i].lower = std::min(values_[i].lower, rhs.values_[i].lower);
+        values_[i].upper = std::max(values_[i].upper, rhs.values_[i].upper);
+    }
+d19 5
+a23 1
+    if (rhs.bottom_) return;
+d25 1
+a25 6
+    for (std::size_t i = 0; i < size(); ++i) {
+        if (rhs.values_[i].lower < values_[i].lower)
+            values_[i].lower = integer_min;
+        if (rhs.values_[i].upper > values_[i].upper)
+            values_[i].upper = integer_max;
+    }
+d30 7
+a36 29
+    if (bottom_) return;
+    const auto a = read(left);
+    Interval result;
+    switch (op) {
+    case NodeKind::Copy:
+        result = a;
+        break;
+    case NodeKind::Neg:
+        result = {-a.upper, -a.lower};
+        break;
+    case NodeKind::Add: {
+        const auto b = read(right);
+        result = {a.lower + b.lower, a.upper + b.upper};
+        break;
+    }
+    case NodeKind::Sub: {
+        const auto b = read(right);
+        if (!left.is_constant && !right.is_constant &&
+            left.variable == right.variable)
+            result = {0, 0};
+        else
+            result = {a.lower - b.upper, a.upper - b.lower};
+        break;
+    }
+    default:
+        throw std::invalid_argument("unsupported interval assignment");
+    }
+    // Read operands before updating target. write() removes overflow results.
+    write(target, result);
+d40 8
+a47 55
+    if (bottom_) return;
+    const auto op = truth ? branch.comparison : negate_compare(branch.comparison);
+    const auto a = read(branch.left);
+    const auto b = read(branch.right);
+    auto filtered_a = a;
+    auto filtered_b = b;
+
+    if (!branch.left.is_constant && !branch.right.is_constant &&
+        branch.left.variable == branch.right.variable) {
+        // Identical slots represent the same value, even if not singleton.
+        if (!compare_constants(0, op, 0)) { set_bottom(); return; }
+    } else {
+        // Project satisfying pairs onto both operands using the old bounds.
+        switch (op) {
+        case CompareOp::Less:
+            filtered_a = filter_bound(a, CompareOp::Less, b.upper);
+            filtered_b = filter_bound(b, CompareOp::Greater, a.lower);
+            break;
+        case CompareOp::LessEqual:
+            filtered_a = filter_bound(a, CompareOp::LessEqual, b.upper);
+            filtered_b = filter_bound(b, CompareOp::GreaterEqual, a.lower);
+            break;
+        case CompareOp::Greater:
+            filtered_a = filter_bound(a, CompareOp::Greater, b.lower);
+            filtered_b = filter_bound(b, CompareOp::Less, a.upper);
+            break;
+        case CompareOp::GreaterEqual:
+            filtered_a = filter_bound(a, CompareOp::GreaterEqual, b.lower);
+            filtered_b = filter_bound(b, CompareOp::LessEqual, a.upper);
+            break;
+        case CompareOp::Equal:
+            filtered_a = filtered_b = intersect_ranges(a, b);
+            break;
+        case CompareOp::NotEqual:
+            if (b.singleton()) filtered_a = filter_bound(a, op, b.lower);
+            if (a.singleton()) filtered_b = filter_bound(b, op, a.lower);
+            break;
+        }
+        // Constants have no slot, so detect empty projections explicitly.
+        if (filtered_a.empty() || filtered_b.empty()) { set_bottom(); return; }
+        if (!branch.left.is_constant) write(branch.left.variable, filtered_a);
+        if (!branch.right.is_constant) write(branch.right.variable, filtered_b);
+    }
+
+    // Recover source-variable constraints hidden behind CFG temporaries.
+    const auto& expression = branch.condition;
+    if (!expression.valid) return;
+    if (expression.coefficients.empty()) {
+        if (!compare_constants(expression.constant, op, 0)) set_bottom();
+        return;
+    }
+    const auto guard = normalize_unary_guard(expression, op);
+    if (guard.valid)
+        write(guard.variable, filter_bound(value(guard.variable),
+                                          guard.comparison, guard.bound));

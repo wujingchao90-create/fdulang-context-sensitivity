@@ -1,0 +1,23 @@
+suite,id,site,I0,I2,O0,O2,class,gain_I,gain_O
+course,11_join_hole,A1,1,1,1,1,联合改进后仍误报,0,0
+course,14_counting_loop,A1,1,1,1,1,联合改进后仍误报,0,0
+course,17_relation_difference,A1,1,1,0,0,单独改动中仅 O0 有效,0,0
+course,19_relation_sum,A1,1,1,0,0,单独改动中仅 O0 有效,0,0
+course,30_context_same_callee_safe,A1,1,0,1,0,单独改动中仅 I2 有效,1,1
+course,32_context_two_layers_safe,A1,1,0,1,0,单独改动中仅 I2 有效,1,1
+course,34_parameter_difference_safe,A1,1,1,0,0,单独改动中仅 O0 有效,0,0
+course,35_parameter_sum_safe,A1,1,1,0,0,单独改动中仅 O0 有效,0,0
+course,39_multiple_returns_reachable,A1,1,1,1,1,联合改进后仍误报,0,0
+course,47_recursive_context_safe,A1,1,1,1,1,联合改进后仍误报,0,0
+custom,u0_s2_d1,A1,1,0,0,0,任一改进均有效,1,0
+custom,u0_s2_d2,A1,1,0,0,0,任一改进均有效,1,0
+custom,u0_s2_d3,A1,1,1,0,0,单独改动中仅 O0 有效,0,0
+custom,u0_s4_d1,A1,1,0,1,0,单独改动中仅 I2 有效,1,1
+custom,u0_s4_d2,A1,1,0,1,0,单独改动中仅 I2 有效,1,1
+custom,u0_s4_d3,A1,1,1,1,1,联合改进后仍误报,0,0
+custom,u2_s2_d1,A1,1,1,0,0,单独改动中仅 O0 有效,0,0
+custom,u2_s2_d2,A1,1,1,0,0,单独改动中仅 O0 有效,0,0
+custom,u2_s2_d3,A1,1,1,0,0,单独改动中仅 O0 有效,0,0
+custom,u2_s4_d1,A1,1,1,1,0,联合改进才有效,0,1
+custom,u2_s4_d2,A1,1,1,1,0,联合改进才有效,0,1
+custom,u2_s4_d3,A1,1,1,1,1,联合改进后仍误报,0,0

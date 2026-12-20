@@ -1,0 +1,445 @@
+{
+  "format_version": 1,
+  "suite": "custom",
+  "semantics": "FDULang 0.1; explicit abort reachability from main",
+  "cases": [
+    {
+      "id": "u0_s2_d1",
+      "source": "u0_s2_d1.fdulang",
+      "source_sha256": "c17f3c46b3d8fed221b47a6347fee525a92dda1e133687e421ce125f14fd02be",
+      "u": 0,
+      "S": 2,
+      "d": 1,
+      "inputs": [
+        0
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": false
+        }
+      ]
+    },
+    {
+      "id": "u0_s2_d2",
+      "source": "u0_s2_d2.fdulang",
+      "source_sha256": "f9d93fcca8ddee84b0639fd71599a5c1daf17d1a5279573e7bf9fe63c5bc44a7",
+      "u": 0,
+      "S": 2,
+      "d": 2,
+      "inputs": [
+        0
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": false
+        }
+      ]
+    },
+    {
+      "id": "u0_s2_d3",
+      "source": "u0_s2_d3.fdulang",
+      "source_sha256": "eb33c8ea42eb121e61731412d59416af7208b05bdf0d3f7991ac78ff19f3ee9d",
+      "u": 0,
+      "S": 2,
+      "d": 3,
+      "inputs": [
+        0
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": false
+        }
+      ]
+    },
+    {
+      "id": "u0_s4_d1",
+      "source": "u0_s4_d1.fdulang",
+      "source_sha256": "f5cac1bcd7971fbd66a74a4370a59f47b20bbe46f1d08f68cb9032bd0269add2",
+      "u": 0,
+      "S": 4,
+      "d": 1,
+      "inputs": [
+        0
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": false
+        }
+      ]
+    },
+    {
+      "id": "u0_s4_d2",
+      "source": "u0_s4_d2.fdulang",
+      "source_sha256": "e974172b75de6c93db2186d9910d7f6699f59248bb9ed0672d468d0461538723",
+      "u": 0,
+      "S": 4,
+      "d": 2,
+      "inputs": [
+        0
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": false
+        }
+      ]
+    },
+    {
+      "id": "u0_s4_d3",
+      "source": "u0_s4_d3.fdulang",
+      "source_sha256": "01c3fd309de7a2258a4b2f7a2ca3ff94dd5a51dfb31de9d6347a7a3576847209",
+      "u": 0,
+      "S": 4,
+      "d": 3,
+      "inputs": [
+        0
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": false
+        }
+      ]
+    },
+    {
+      "id": "u0_s3_d1",
+      "source": "u0_s3_d1.fdulang",
+      "source_sha256": "3399fe74f2f14cd02e4f4ae671d4a92d192e08158dca2072fb4e5aef74b7db0b",
+      "u": 0,
+      "S": 3,
+      "d": 1,
+      "inputs": [
+        0
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": true,
+          "witness_input": "0\n"
+        }
+      ]
+    },
+    {
+      "id": "u0_s3_d2",
+      "source": "u0_s3_d2.fdulang",
+      "source_sha256": "036c1ebb6dbe85fde729f2b0f8b9251da443b111ff07b84be054e38d0bff4a40",
+      "u": 0,
+      "S": 3,
+      "d": 2,
+      "inputs": [
+        0
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": true,
+          "witness_input": "0\n"
+        }
+      ]
+    },
+    {
+      "id": "u0_s3_d3",
+      "source": "u0_s3_d3.fdulang",
+      "source_sha256": "ac071e4ddd7ffdf3e5f2bfb59f87aa64343c0e3720513ab0b772c44c0ac8a10b",
+      "u": 0,
+      "S": 3,
+      "d": 3,
+      "inputs": [
+        0
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": true,
+          "witness_input": "0\n"
+        }
+      ]
+    },
+    {
+      "id": "u2_s2_d1",
+      "source": "u2_s2_d1.fdulang",
+      "source_sha256": "97f32159a85b0189173bc8bb117a44b61b75a07a890b6f707a015b60f1be3358",
+      "u": 2,
+      "S": 2,
+      "d": 1,
+      "inputs": [
+        0,
+        1,
+        2
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": false
+        }
+      ]
+    },
+    {
+      "id": "u2_s2_d2",
+      "source": "u2_s2_d2.fdulang",
+      "source_sha256": "f8236ed3660344fb496cad3b3c1bfff0b8ff4e82b32252a312ff29a447b8613d",
+      "u": 2,
+      "S": 2,
+      "d": 2,
+      "inputs": [
+        0,
+        1,
+        2
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": false
+        }
+      ]
+    },
+    {
+      "id": "u2_s2_d3",
+      "source": "u2_s2_d3.fdulang",
+      "source_sha256": "61402cba24e175bd1e68dce4804dfb081b744ce1bcba54f8c49b4b4fb87b9990",
+      "u": 2,
+      "S": 2,
+      "d": 3,
+      "inputs": [
+        0,
+        1,
+        2
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": false
+        }
+      ]
+    },
+    {
+      "id": "u2_s4_d1",
+      "source": "u2_s4_d1.fdulang",
+      "source_sha256": "72cea2f034004cfa2ab1bf8ef079e2102a8c168f6c2ee5895c96e749b0655e23",
+      "u": 2,
+      "S": 4,
+      "d": 1,
+      "inputs": [
+        0,
+        1,
+        2
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": false
+        }
+      ]
+    },
+    {
+      "id": "u2_s4_d2",
+      "source": "u2_s4_d2.fdulang",
+      "source_sha256": "f52ae26dca9c3727e57e752e472d2a5237e62646a2850773fbdf1ead59be5e51",
+      "u": 2,
+      "S": 4,
+      "d": 2,
+      "inputs": [
+        0,
+        1,
+        2
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": false
+        }
+      ]
+    },
+    {
+      "id": "u2_s4_d3",
+      "source": "u2_s4_d3.fdulang",
+      "source_sha256": "9f1f71f94c78bc7326b6f3ee53c035a30ae0ec1db659b58ddfd04ec1f8df6b85",
+      "u": 2,
+      "S": 4,
+      "d": 3,
+      "inputs": [
+        0,
+        1,
+        2
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": false
+        }
+      ]
+    },
+    {
+      "id": "u2_s3_d1",
+      "source": "u2_s3_d1.fdulang",
+      "source_sha256": "2233f0eeae035bf66939d3e5cac467ffda92f92f9eefc8d6e268f60fb6975ea5",
+      "u": 2,
+      "S": 3,
+      "d": 1,
+      "inputs": [
+        0,
+        1,
+        2
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": true,
+          "witness_input": "0\n"
+        }
+      ]
+    },
+    {
+      "id": "u2_s3_d2",
+      "source": "u2_s3_d2.fdulang",
+      "source_sha256": "5a48b65073377c0963f85483c71a6bbfab5fb165fac6d2c8d072af795924b08e",
+      "u": 2,
+      "S": 3,
+      "d": 2,
+      "inputs": [
+        0,
+        1,
+        2
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": true,
+          "witness_input": "0\n"
+        }
+      ]
+    },
+    {
+      "id": "u2_s3_d3",
+      "source": "u2_s3_d3.fdulang",
+      "source_sha256": "e19ef5cbb5dfa0e61896161753666af7a82f336a147ae644f4e1b65bb15bd341",
+      "u": 2,
+      "S": 3,
+      "d": 3,
+      "inputs": [
+        0,
+        1,
+        2
+      ],
+      "aborts": [
+        {
+          "id": "A1",
+          "function": "probe",
+          "location": {
+            "offset": 39,
+            "line": 2,
+            "column": 23
+          },
+          "reachable": true,
+          "witness_input": "0\n"
+        }
+      ]
+    }
+  ]
+}

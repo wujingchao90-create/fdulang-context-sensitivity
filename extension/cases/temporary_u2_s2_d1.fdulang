@@ -1,0 +1,16 @@
+fn probe(x, y) {
+    let z = x + y;
+    if (z == 3) { abort; }
+    return 0;
+}
+
+fn main() {
+    let t = 0;
+    input(t);
+    if (t < 0) { halt; }
+    if (t > 2) { halt; }
+    let b = 2 - t;
+    probe(t, 2 - t);
+    probe(b, 2 - b);
+    halt;
+}

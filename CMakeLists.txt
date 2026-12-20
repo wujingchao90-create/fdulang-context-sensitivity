@@ -1,0 +1,16 @@
+cmake_minimum_required(VERSION 3.16)
+project(context_experiment LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_EXTENSIONS OFF)
+enable_testing()
+set(FDULANG_BUILD_LANGUAGE_TESTS OFF CACHE BOOL "")
+add_subdirectory(vendor/fdulang)
+add_executable(bench scripts/bench.cpp)
+target_link_libraries(bench PRIVATE fdulang_core)
+
+# Keep the ordinary solver in fdulang_core, with its original public name.
+include(extension/selective.cmake)
+add_executable(extra_bench extension/extra_bench.cpp "${CMAKE_CURRENT_BINARY_DIR}/selective.cpp")
+target_include_directories(extra_bench PRIVATE vendor/fdulang/src)
+target_link_libraries(extra_bench PRIVATE fdulang_core)
+fdulang_warnings(extra_bench)

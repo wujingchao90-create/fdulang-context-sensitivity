@@ -1,0 +1,103 @@
+group,domain,from,to,paired_negative_sites,new_FP,removed_FP,new_ids,removed_ids
+temporary,I,parent-K0,K0,12,0,0,,
+temporary,I,parent-K1,K1,12,0,0,,
+temporary,I,parent-K2,K2,12,0,0,,
+temporary,I,parent-K3,K3,12,0,0,,
+temporary,I,parent-S1,S1,12,0,0,,
+dormant,I,parent-K0,K0,8,0,0,,
+dormant,I,parent-K1,K1,8,0,0,,
+dormant,I,parent-K2,K2,8,0,0,,
+dormant,I,parent-K3,K3,8,0,0,,
+dormant,I,parent-S1,S1,8,4,0,dormant_u0_s2_d2:A1 dormant_u0_s2_d3:A1 dormant_u0_s4_d2:A1 dormant_u0_s4_d3:A1,
+deep,I,parent-K0,K0,4,0,0,,
+deep,I,parent-K1,K1,4,0,0,,
+deep,I,parent-K2,K2,4,0,0,,
+deep,I,parent-K3,K3,4,2,0,deep_u0_s2_d5:A1 deep_u0_s4_d5:A1,
+deep,I,parent-S1,S1,4,0,0,,
+course,I,K2,K3,43,0,0,,
+course,I,K1,S1,43,0,1,,32_context_two_layers_safe:A1
+course,I,K2,S1,43,0,0,,
+course,I,K3,S1,43,0,0,,
+custom,I,K2,K3,12,0,2,,u0_s2_d3:A1 u0_s4_d3:A1
+custom,I,K1,S1,12,0,4,,u0_s2_d2:A1 u0_s2_d3:A1 u0_s4_d2:A1 u0_s4_d3:A1
+custom,I,K2,S1,12,0,2,,u0_s2_d3:A1 u0_s4_d3:A1
+custom,I,K3,S1,12,0,0,,
+temporary,I,K2,K3,12,0,2,,temporary_u0_s2_d3:A1 temporary_u0_s4_d3:A1
+temporary,I,K1,S1,12,0,4,,temporary_u0_s2_d2:A1 temporary_u0_s2_d3:A1 temporary_u0_s4_d2:A1 temporary_u0_s4_d3:A1
+temporary,I,K2,S1,12,0,2,,temporary_u0_s2_d3:A1 temporary_u0_s4_d3:A1
+temporary,I,K3,S1,12,0,0,,
+dormant,I,K2,K3,8,0,2,,dormant_u0_s2_d3:A1 dormant_u0_s4_d3:A1
+dormant,I,K1,S1,8,0,0,,
+dormant,I,K2,S1,8,2,0,dormant_u0_s2_d2:A1 dormant_u0_s4_d2:A1,
+dormant,I,K3,S1,8,4,0,dormant_u0_s2_d2:A1 dormant_u0_s2_d3:A1 dormant_u0_s4_d2:A1 dormant_u0_s4_d3:A1,
+deep,I,K2,K3,4,0,0,,
+deep,I,K1,S1,4,0,2,,deep_u0_s2_d5:A1 deep_u0_s4_d5:A1
+deep,I,K2,S1,4,0,2,,deep_u0_s2_d5:A1 deep_u0_s4_d5:A1
+deep,I,K3,S1,4,0,2,,deep_u0_s2_d5:A1 deep_u0_s4_d5:A1
+fan02,I,K2,K3,1,0,1,,fan02:A1
+fan02,I,K1,S1,1,0,1,,fan02:A1
+fan02,I,K2,S1,1,0,1,,fan02:A1
+fan02,I,K3,S1,1,0,0,,
+fan04,I,K2,K3,1,0,1,,fan04:A1
+fan04,I,K1,S1,1,0,1,,fan04:A1
+fan04,I,K2,S1,1,0,1,,fan04:A1
+fan04,I,K3,S1,1,0,0,,
+fan08,I,K2,K3,1,0,1,,fan08:A1
+fan08,I,K1,S1,1,0,1,,fan08:A1
+fan08,I,K2,S1,1,0,1,,fan08:A1
+fan08,I,K3,S1,1,0,0,,
+fan16,I,K2,K3,1,0,1,,fan16:A1
+fan16,I,K1,S1,1,0,1,,fan16:A1
+fan16,I,K2,S1,1,0,1,,fan16:A1
+fan16,I,K3,S1,1,0,0,,
+temporary,O,parent-K0,K0,12,6,0,temporary_u0_s2_d1:A1 temporary_u0_s2_d2:A1 temporary_u0_s2_d3:A1 temporary_u2_s2_d1:A1 temporary_u2_s2_d2:A1 temporary_u2_s2_d3:A1,
+temporary,O,parent-K1,K1,12,6,0,temporary_u0_s2_d2:A1 temporary_u0_s2_d3:A1 temporary_u2_s2_d1:A1 temporary_u2_s2_d2:A1 temporary_u2_s2_d3:A1 temporary_u2_s4_d1:A1,
+temporary,O,parent-K2,K2,12,6,0,temporary_u0_s2_d3:A1 temporary_u2_s2_d1:A1 temporary_u2_s2_d2:A1 temporary_u2_s2_d3:A1 temporary_u2_s4_d1:A1 temporary_u2_s4_d2:A1,
+temporary,O,parent-K3,K3,12,6,0,temporary_u2_s2_d1:A1 temporary_u2_s2_d2:A1 temporary_u2_s2_d3:A1 temporary_u2_s4_d1:A1 temporary_u2_s4_d2:A1 temporary_u2_s4_d3:A1,
+temporary,O,parent-S1,S1,12,6,0,temporary_u2_s2_d1:A1 temporary_u2_s2_d2:A1 temporary_u2_s2_d3:A1 temporary_u2_s4_d1:A1 temporary_u2_s4_d2:A1 temporary_u2_s4_d3:A1,
+dormant,O,parent-K0,K0,8,0,0,,
+dormant,O,parent-K1,K1,8,0,0,,
+dormant,O,parent-K2,K2,8,0,0,,
+dormant,O,parent-K3,K3,8,0,0,,
+dormant,O,parent-S1,S1,8,4,0,dormant_u0_s4_d2:A1 dormant_u0_s4_d3:A1 dormant_u2_s4_d2:A1 dormant_u2_s4_d3:A1,
+deep,O,parent-K0,K0,4,0,0,,
+deep,O,parent-K1,K1,4,0,0,,
+deep,O,parent-K2,K2,4,0,0,,
+deep,O,parent-K3,K3,4,2,0,deep_u0_s4_d5:A1 deep_u2_s4_d5:A1,
+deep,O,parent-S1,S1,4,0,0,,
+course,O,K2,K3,43,0,0,,
+course,O,K1,S1,43,0,1,,32_context_two_layers_safe:A1
+course,O,K2,S1,43,0,0,,
+course,O,K3,S1,43,0,0,,
+custom,O,K2,K3,12,0,2,,u0_s4_d3:A1 u2_s4_d3:A1
+custom,O,K1,S1,12,0,4,,u0_s4_d2:A1 u0_s4_d3:A1 u2_s4_d2:A1 u2_s4_d3:A1
+custom,O,K2,S1,12,0,2,,u0_s4_d3:A1 u2_s4_d3:A1
+custom,O,K3,S1,12,0,0,,
+temporary,O,K2,K3,12,0,2,,temporary_u0_s2_d3:A1 temporary_u0_s4_d3:A1
+temporary,O,K1,S1,12,0,4,,temporary_u0_s2_d2:A1 temporary_u0_s2_d3:A1 temporary_u0_s4_d2:A1 temporary_u0_s4_d3:A1
+temporary,O,K2,S1,12,0,2,,temporary_u0_s2_d3:A1 temporary_u0_s4_d3:A1
+temporary,O,K3,S1,12,0,0,,
+dormant,O,K2,K3,8,0,2,,dormant_u0_s4_d3:A1 dormant_u2_s4_d3:A1
+dormant,O,K1,S1,8,0,0,,
+dormant,O,K2,S1,8,2,0,dormant_u0_s4_d2:A1 dormant_u2_s4_d2:A1,
+dormant,O,K3,S1,8,4,0,dormant_u0_s4_d2:A1 dormant_u0_s4_d3:A1 dormant_u2_s4_d2:A1 dormant_u2_s4_d3:A1,
+deep,O,K2,K3,4,0,0,,
+deep,O,K1,S1,4,0,2,,deep_u0_s4_d5:A1 deep_u2_s4_d5:A1
+deep,O,K2,S1,4,0,2,,deep_u0_s4_d5:A1 deep_u2_s4_d5:A1
+deep,O,K3,S1,4,0,2,,deep_u0_s4_d5:A1 deep_u2_s4_d5:A1
+fan02,O,K2,K3,1,0,1,,fan02:A1
+fan02,O,K1,S1,1,0,1,,fan02:A1
+fan02,O,K2,S1,1,0,1,,fan02:A1
+fan02,O,K3,S1,1,0,0,,
+fan04,O,K2,K3,1,0,1,,fan04:A1
+fan04,O,K1,S1,1,0,1,,fan04:A1
+fan04,O,K2,S1,1,0,1,,fan04:A1
+fan04,O,K3,S1,1,0,0,,
+fan08,O,K2,K3,1,0,1,,fan08:A1
+fan08,O,K1,S1,1,0,1,,fan08:A1
+fan08,O,K2,S1,1,0,1,,fan08:A1
+fan08,O,K3,S1,1,0,0,,
+fan16,O,K2,K3,1,0,1,,fan16:A1
+fan16,O,K1,S1,1,0,1,,fan16:A1
+fan16,O,K2,S1,1,0,1,,fan16:A1
+fan16,O,K3,S1,1,0,0,,

@@ -1,0 +1,32 @@
+fn probe(x, y) {
+    if (x + y == 3) { abort; }
+    return 0;
+}
+
+fn relay1(x, y) {
+    return probe(x, y);
+}
+
+fn relay2(x, y) {
+    return relay1(x, y);
+}
+
+fn main() {
+    relay2(0, 2);
+    relay2(2, 2);
+    relay2(0, 2);
+    relay2(2, 2);
+    relay2(0, 2);
+    relay2(2, 2);
+    relay2(0, 2);
+    relay2(2, 2);
+    relay2(0, 2);
+    relay2(2, 2);
+    relay2(0, 2);
+    relay2(2, 2);
+    relay2(0, 2);
+    relay2(2, 2);
+    relay2(0, 2);
+    relay2(2, 2);
+    halt;
+}

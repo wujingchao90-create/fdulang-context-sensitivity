@@ -1,0 +1,35 @@
+d4 3
+a6 8
+CallString next_context(const CallString& caller, int call_site, std::size_t k) {
+    if (k == 0) return {};
+    CallString result;
+    const std::size_t keep_old = caller.size() >= k ? k - 1 : caller.size();
+    result.reserve(keep_old + 1);
+    result.insert(result.end(), caller.end() - static_cast<std::ptrdiff_t>(keep_old), caller.end());
+    result.push_back(call_site);
+    return result;
+d10 1
+a10 1
+    const AbstractState& caller, const Node& call, const FunctionCfg& callee,
+d12 2
+a13 6
+    const std::size_t dimensions = callee.variables.size();
+    if (caller.is_bottom()) return domain.bottom(dimensions);
+    // Read all arguments from the old caller state at once (keeps relations),
+    // then place the i-th argument slot into the i-th formal parameter slot.
+    auto arguments = caller.remap(call.arguments);
+    return arguments->embed(dimensions, callee.parameters);
+d19 2
+a20 5
+    if (current.is_bottom() && incoming.is_bottom()) return domain.bottom(dimensions);
+    if (current.is_bottom()) return incoming.clone();
+    auto result = current.clone();
+    result->join_with(incoming);
+    return result;
+d25 3
+a27 5
+    if (current.is_bottom() && incoming.is_bottom()) return domain.bottom(1);
+    if (current.is_bottom()) return incoming.clone();
+    auto result = current.clone();
+    result->join_with(incoming);
+    return result;

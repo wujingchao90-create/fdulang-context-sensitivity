@@ -1,0 +1,159 @@
+d6 6
+a11 4
+    // sx*x + sy*y <= c is encoded as signed(p) - signed(q) <= c, where
+    // signed(2*v) = +v and signed(2*v+1) = -v.
+    index(x);
+    if (y != -1) index(y);
+a12 34
+    if (bottom_) return;
+
+    const std::size_t px = 2 * static_cast<std::size_t>(x) + (sx > 0 ? 0 : 1);
+
+    if (y == -1 || (y == x && sy == sx)) {
+        // Unary constraint k*x <= c with k = 1 (unary) or 2 (x occurs twice).
+        const std::int64_t k = y == -1 ? 1 : 2;
+        const std::int64_t lower = sx > 0 ? k * integer_min : -k * integer_max;
+        const std::int64_t upper = sx > 0 ? k * integer_max : -k * integer_min;
+        if (c < lower) { set_bottom(); return; }
+        if (c >= upper) return; // always holds
+        // (+/-x) - (-/+x) = +/-2x <= 2c (unary) or <= c (already doubled).
+        add_difference(px, px ^ 1, y == -1 ? 2 * c : c);
+        normalize();
+        return;
+    }
+
+    if (y == x) {
+        // Opposite signs: the left-hand side is identically 0.
+        if (0 > c) set_bottom();
+        return;
+    }
+
+    // Two distinct variables: range of sx*x + sy*y from the int32 bounds.
+    const std::int64_t x_lo = sx > 0 ? integer_min : -integer_max;
+    const std::int64_t x_hi = sx > 0 ? integer_max : -integer_min;
+    const std::int64_t y_lo = sy > 0 ? integer_min : -integer_max;
+    const std::int64_t y_hi = sy > 0 ? integer_max : -integer_min;
+    if (c < x_lo + y_lo) { set_bottom(); return; }
+    if (c >= x_hi + y_hi) return;
+    // sy*y = -signed(q) where q is the opposite-sign view of y.
+    const std::size_t qy = 2 * static_cast<std::size_t>(y) + (sy > 0 ? 1 : 0);
+    add_difference(px, qy, c);
+    normalize();
+d16 6
+a21 1
+    const auto v = index(variable);
+d23 1
+a23 6
+    if (bottom_) return;
+    for (std::size_t p = 0; p < width(); ++p)
+        for (std::size_t q = 0; q < width(); ++q)
+            if (p / 2 == v || q / 2 == v)
+                dbm_[cell(p, q)] = p == q ? DbmBound::finite(0) : DbmBound{};
+    normalize();
+d27 4
+d33 1
+a33 1
+    if (rhs.bottom_) return;
+d35 1
+a35 3
+    for (std::size_t i = 0; i < dbm_.size(); ++i)
+        dbm_[i] = bound_max(dbm_[i], rhs.dbm_[i]);
+    normalize();
+d40 7
+a46 60
+    index(target);
+    if (bottom_) return;
+
+    // Exact forms target = sign*source + offset.
+    auto affine = [&](int source, int sign, std::int64_t offset) {
+        affine_image(target, source, sign, offset);
+    };
+
+    switch (op) {
+    case NodeKind::Copy:
+        if (!left.is_constant) { affine(left.variable, 1, 0); return; }
+        break;
+    case NodeKind::Neg:
+        if (!left.is_constant) { affine(left.variable, -1, 0); return; }
+        break;
+    case NodeKind::Add:
+        if (left.is_constant && !right.is_constant) {
+            affine(right.variable, 1, left.constant); return;
+        }
+        if (!left.is_constant && right.is_constant) {
+            affine(left.variable, 1, right.constant); return;
+        }
+        break;
+    case NodeKind::Sub:
+        if (!left.is_constant && right.is_constant) {
+            affine(left.variable, 1, -static_cast<std::int64_t>(right.constant)); return;
+        }
+        if (left.is_constant && !right.is_constant) {
+            affine(right.variable, -1, left.constant); return;
+        }
+        break;
+    default:
+        throw std::invalid_argument("unsupported octagon assignment");
+    }
+
+    // Interval fallback, evaluated on the old state.
+    const auto a = read(left);
+    Interval result;
+    switch (op) {
+    case NodeKind::Copy:
+        result = a;
+        break;
+    case NodeKind::Neg:
+        result = {-a.upper, -a.lower};
+        break;
+    case NodeKind::Add: {
+        const auto b = read(right);
+        result = {a.lower + b.lower, a.upper + b.upper};
+        break;
+    }
+    default: { // Sub
+        const auto b = read(right);
+        if (!left.is_constant && !right.is_constant &&
+            left.variable == right.variable)
+            result = {0, 0};
+        else
+            result = {a.lower - b.upper, a.upper - b.lower};
+        break;
+    }
+    }
+a47 1
+    add_interval(target, result);
+d51 8
+a58 32
+    reset_widening();
+    if (bottom_) return;
+    const auto op = truth ? branch.comparison : negate_compare(branch.comparison);
+
+    auto filter = [&](const LinearExpr& expression) {
+        if (bottom_) return;
+        if (op == CompareOp::Equal) {
+            assume_inequality(expression, CompareOp::LessEqual);
+            assume_inequality(expression, CompareOp::GreaterEqual);
+        } else if (op == CompareOp::NotEqual) {
+            OctagonState less(*this), greater(*this);
+            less.assume_inequality(expression, CompareOp::Less);
+            greater.assume_inequality(expression, CompareOp::Greater);
+            less.join_with(greater);
+            *this = less;
+        } else {
+            assume_inequality(expression, op);
+        }
+    };
+
+    // 1. Evaluated operands: left - right.
+    LinearExpr difference;
+    auto accumulate = [&](const Operand& operand, int sign) {
+        if (operand.is_constant) difference.constant += sign * static_cast<std::int64_t>(operand.constant);
+        else difference.coefficients[operand.variable] += sign;
+    };
+    accumulate(branch.left, 1);
+    accumulate(branch.right, -1);
+    filter(difference);
+
+    // 2. Original source condition (recovers relations hidden by temporaries).
+    if (!bottom_) filter(branch.condition);

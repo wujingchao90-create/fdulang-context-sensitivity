@@ -1,0 +1,638 @@
+[
+  {
+    "group": "temporary",
+    "id": "temporary_u0_s2_d1",
+    "source": "extension/cases/temporary_u0_s2_d1.fdulang",
+    "parent": "u0_s2_d1",
+    "u": 0,
+    "S": 2,
+    "d": 1,
+    "B": 2,
+    "source_sha256": "ef3c9a394bcc0a00e62dc8e84efbe2d4b071f6dde6ca0877f0248e1e452911f9",
+    "inputs": [
+      "0"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u0_s2_d2",
+    "source": "extension/cases/temporary_u0_s2_d2.fdulang",
+    "parent": "u0_s2_d2",
+    "u": 0,
+    "S": 2,
+    "d": 2,
+    "B": 2,
+    "source_sha256": "f5d4e9649f31d47f8f6e04fba634e527377b5186b91d16c60a42a222dd71ba96",
+    "inputs": [
+      "0"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u0_s2_d3",
+    "source": "extension/cases/temporary_u0_s2_d3.fdulang",
+    "parent": "u0_s2_d3",
+    "u": 0,
+    "S": 2,
+    "d": 3,
+    "B": 2,
+    "source_sha256": "4ec9b4ece7fba602ec50caf1a7e96ace758cd82a701f585cc26fcfd33445621a",
+    "inputs": [
+      "0"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u0_s3_d1",
+    "source": "extension/cases/temporary_u0_s3_d1.fdulang",
+    "parent": "u0_s3_d1",
+    "u": 0,
+    "S": 3,
+    "d": 1,
+    "B": 2,
+    "source_sha256": "33003ffce131898538e6ba11022368b1d726aeb496a737739c32f7b1f06afb04",
+    "inputs": [
+      "0"
+    ],
+    "reachable": true
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u0_s3_d2",
+    "source": "extension/cases/temporary_u0_s3_d2.fdulang",
+    "parent": "u0_s3_d2",
+    "u": 0,
+    "S": 3,
+    "d": 2,
+    "B": 2,
+    "source_sha256": "8b67bc3f961ecb49724d03615db3a6a9666bd339f885f5fbbd4e0ed00fa0b92a",
+    "inputs": [
+      "0"
+    ],
+    "reachable": true
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u0_s3_d3",
+    "source": "extension/cases/temporary_u0_s3_d3.fdulang",
+    "parent": "u0_s3_d3",
+    "u": 0,
+    "S": 3,
+    "d": 3,
+    "B": 2,
+    "source_sha256": "e21f507bb9b859b36e4682bc884babb6ab7eecc451747c689a080ec28db18cac",
+    "inputs": [
+      "0"
+    ],
+    "reachable": true
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u0_s4_d1",
+    "source": "extension/cases/temporary_u0_s4_d1.fdulang",
+    "parent": "u0_s4_d1",
+    "u": 0,
+    "S": 4,
+    "d": 1,
+    "B": 2,
+    "source_sha256": "3742337b1fed2ec3579f36a043308649a9aae4bdb9fdbc0c29100fb9afa98bde",
+    "inputs": [
+      "0"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u0_s4_d2",
+    "source": "extension/cases/temporary_u0_s4_d2.fdulang",
+    "parent": "u0_s4_d2",
+    "u": 0,
+    "S": 4,
+    "d": 2,
+    "B": 2,
+    "source_sha256": "d43f791745d271d175584098182ba1e6af71d7d8f88994cdea3a442e56c4e74d",
+    "inputs": [
+      "0"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u0_s4_d3",
+    "source": "extension/cases/temporary_u0_s4_d3.fdulang",
+    "parent": "u0_s4_d3",
+    "u": 0,
+    "S": 4,
+    "d": 3,
+    "B": 2,
+    "source_sha256": "08c9fba4ec8d1a3711feef1888833e16105d78a6f944d1af8c115a7ae3c22e52",
+    "inputs": [
+      "0"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u2_s2_d1",
+    "source": "extension/cases/temporary_u2_s2_d1.fdulang",
+    "parent": "u2_s2_d1",
+    "u": 2,
+    "S": 2,
+    "d": 1,
+    "B": 2,
+    "source_sha256": "f96a558719cd4ce5440565fa974f2dd67b11a2981a2d806a6a3552166fe4e7b8",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u2_s2_d2",
+    "source": "extension/cases/temporary_u2_s2_d2.fdulang",
+    "parent": "u2_s2_d2",
+    "u": 2,
+    "S": 2,
+    "d": 2,
+    "B": 2,
+    "source_sha256": "09b3bad04a84914bad32fb9fcd49fad7ebaaa426ccdaf1fcb0bf8dad466637aa",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u2_s2_d3",
+    "source": "extension/cases/temporary_u2_s2_d3.fdulang",
+    "parent": "u2_s2_d3",
+    "u": 2,
+    "S": 2,
+    "d": 3,
+    "B": 2,
+    "source_sha256": "b1e5087f0e31821b7037a07ba0221ac28202937c25eadbbabce001e17a7bbefa",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u2_s3_d1",
+    "source": "extension/cases/temporary_u2_s3_d1.fdulang",
+    "parent": "u2_s3_d1",
+    "u": 2,
+    "S": 3,
+    "d": 1,
+    "B": 2,
+    "source_sha256": "34a7909a231a24f2b04221b4d5e3d07e99354dd2f0434ca51c5e277d94f49006",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": true
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u2_s3_d2",
+    "source": "extension/cases/temporary_u2_s3_d2.fdulang",
+    "parent": "u2_s3_d2",
+    "u": 2,
+    "S": 3,
+    "d": 2,
+    "B": 2,
+    "source_sha256": "678a2de3dc0800c4639152f9c07487d7a65064f34c3d9794f2e8a0a0da8ffec5",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": true
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u2_s3_d3",
+    "source": "extension/cases/temporary_u2_s3_d3.fdulang",
+    "parent": "u2_s3_d3",
+    "u": 2,
+    "S": 3,
+    "d": 3,
+    "B": 2,
+    "source_sha256": "3406e3569ea813cae1e1867e9cafae30d12f101647d3e1faada9a28b5895d740",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": true
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u2_s4_d1",
+    "source": "extension/cases/temporary_u2_s4_d1.fdulang",
+    "parent": "u2_s4_d1",
+    "u": 2,
+    "S": 4,
+    "d": 1,
+    "B": 2,
+    "source_sha256": "9632c59fd5e519090bcd6b0a89a32d4efd25703f43ba6827d1ad1fee1908cfba",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u2_s4_d2",
+    "source": "extension/cases/temporary_u2_s4_d2.fdulang",
+    "parent": "u2_s4_d2",
+    "u": 2,
+    "S": 4,
+    "d": 2,
+    "B": 2,
+    "source_sha256": "ae4618173c889d7cdd28f2458424a1b8090666d86e57710a82cb57f3072e954d",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "temporary",
+    "id": "temporary_u2_s4_d3",
+    "source": "extension/cases/temporary_u2_s4_d3.fdulang",
+    "parent": "u2_s4_d3",
+    "u": 2,
+    "S": 4,
+    "d": 3,
+    "B": 2,
+    "source_sha256": "e9f53f4101c9c3082ffc8a81c5d9bc8501f4a397c564cf003ece2228fde73452",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "dormant",
+    "id": "dormant_u0_s2_d2",
+    "source": "extension/cases/dormant_u0_s2_d2.fdulang",
+    "parent": "u0_s2_d2",
+    "u": 0,
+    "S": 2,
+    "d": 2,
+    "B": 2,
+    "source_sha256": "cdb5b5f2b062e8fb1cfa9de2ceb31f5c63fa08a44a4d1d4b133f12240596ecb5",
+    "inputs": [
+      "0"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "dormant",
+    "id": "dormant_u0_s2_d3",
+    "source": "extension/cases/dormant_u0_s2_d3.fdulang",
+    "parent": "u0_s2_d3",
+    "u": 0,
+    "S": 2,
+    "d": 3,
+    "B": 2,
+    "source_sha256": "7c3cb34f9fdd8a32544a0d6d9ad975f4b50c545a073385ff509bd7dfb25b2f15",
+    "inputs": [
+      "0"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "dormant",
+    "id": "dormant_u0_s3_d2",
+    "source": "extension/cases/dormant_u0_s3_d2.fdulang",
+    "parent": "u0_s3_d2",
+    "u": 0,
+    "S": 3,
+    "d": 2,
+    "B": 2,
+    "source_sha256": "3c78b23ea0dd150d1ad92257efa002730f3a74f12145a00e50f1e328cb1137c9",
+    "inputs": [
+      "0"
+    ],
+    "reachable": true
+  },
+  {
+    "group": "dormant",
+    "id": "dormant_u0_s3_d3",
+    "source": "extension/cases/dormant_u0_s3_d3.fdulang",
+    "parent": "u0_s3_d3",
+    "u": 0,
+    "S": 3,
+    "d": 3,
+    "B": 2,
+    "source_sha256": "a98e2f88e68eb8fed66e3068c09de77719abe0687ce86d81c5cf5beaf12ad5a0",
+    "inputs": [
+      "0"
+    ],
+    "reachable": true
+  },
+  {
+    "group": "dormant",
+    "id": "dormant_u0_s4_d2",
+    "source": "extension/cases/dormant_u0_s4_d2.fdulang",
+    "parent": "u0_s4_d2",
+    "u": 0,
+    "S": 4,
+    "d": 2,
+    "B": 2,
+    "source_sha256": "a3f770a1f6a55df89a8afc95359c37693f4d82e8e565e6a2b07187cace8ed18b",
+    "inputs": [
+      "0"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "dormant",
+    "id": "dormant_u0_s4_d3",
+    "source": "extension/cases/dormant_u0_s4_d3.fdulang",
+    "parent": "u0_s4_d3",
+    "u": 0,
+    "S": 4,
+    "d": 3,
+    "B": 2,
+    "source_sha256": "f31522faa76cd044cf705d4728a963f0e7ecc0a7f28c49d1c08a2863304def8d",
+    "inputs": [
+      "0"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "dormant",
+    "id": "dormant_u2_s2_d2",
+    "source": "extension/cases/dormant_u2_s2_d2.fdulang",
+    "parent": "u2_s2_d2",
+    "u": 2,
+    "S": 2,
+    "d": 2,
+    "B": 2,
+    "source_sha256": "b98aecf7619129340ca4d3e56541f79ebb49d25fdf66d9bfa013c42d651754f7",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "dormant",
+    "id": "dormant_u2_s2_d3",
+    "source": "extension/cases/dormant_u2_s2_d3.fdulang",
+    "parent": "u2_s2_d3",
+    "u": 2,
+    "S": 2,
+    "d": 3,
+    "B": 2,
+    "source_sha256": "b21adf30a6ddbec132366a2bd87dd7a02588499f34a7554844af93c8d375903b",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "dormant",
+    "id": "dormant_u2_s3_d2",
+    "source": "extension/cases/dormant_u2_s3_d2.fdulang",
+    "parent": "u2_s3_d2",
+    "u": 2,
+    "S": 3,
+    "d": 2,
+    "B": 2,
+    "source_sha256": "39869e67dcea942e9e3df2bb02685ab538586600240a7afce855bd2329657b06",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": true
+  },
+  {
+    "group": "dormant",
+    "id": "dormant_u2_s3_d3",
+    "source": "extension/cases/dormant_u2_s3_d3.fdulang",
+    "parent": "u2_s3_d3",
+    "u": 2,
+    "S": 3,
+    "d": 3,
+    "B": 2,
+    "source_sha256": "ef06d118a5a3204fca32d5172e3483a1b69c03cea6304ac90b30cd28bf9e53bc",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": true
+  },
+  {
+    "group": "dormant",
+    "id": "dormant_u2_s4_d2",
+    "source": "extension/cases/dormant_u2_s4_d2.fdulang",
+    "parent": "u2_s4_d2",
+    "u": 2,
+    "S": 4,
+    "d": 2,
+    "B": 2,
+    "source_sha256": "0e697d87600a2d276514c506b864aa87e352547bec3cd3c3b9c9bf36216ecb74",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "dormant",
+    "id": "dormant_u2_s4_d3",
+    "source": "extension/cases/dormant_u2_s4_d3.fdulang",
+    "parent": "u2_s4_d3",
+    "u": 2,
+    "S": 4,
+    "d": 3,
+    "B": 2,
+    "source_sha256": "5ea5f3dfa688789e174630bf5ab69a1a9e9685addb17db249b45b185c896b4a9",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "deep",
+    "id": "deep_u0_s2_d5",
+    "source": "extension/cases/deep_u0_s2_d5.fdulang",
+    "parent": "u0_s2_d3",
+    "u": 0,
+    "S": 2,
+    "d": 5,
+    "B": 2,
+    "source_sha256": "bcd539ce2c0c1e1f4e0844dbfe45c7abb0e193adf7bb1be843832b21a4fa8530",
+    "inputs": [
+      "0"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "deep",
+    "id": "deep_u0_s3_d5",
+    "source": "extension/cases/deep_u0_s3_d5.fdulang",
+    "parent": "u0_s3_d3",
+    "u": 0,
+    "S": 3,
+    "d": 5,
+    "B": 2,
+    "source_sha256": "0bcd5adfd2c27c705df2ef37ca7a62fa3f883f62c12d74fb1dbe177784b84347",
+    "inputs": [
+      "0"
+    ],
+    "reachable": true
+  },
+  {
+    "group": "deep",
+    "id": "deep_u0_s4_d5",
+    "source": "extension/cases/deep_u0_s4_d5.fdulang",
+    "parent": "u0_s4_d3",
+    "u": 0,
+    "S": 4,
+    "d": 5,
+    "B": 2,
+    "source_sha256": "665fc83a38cdeb40987c92566c0d0cd5dc9eafb2afa255dd55c2923d37cbfaa0",
+    "inputs": [
+      "0"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "deep",
+    "id": "deep_u2_s2_d5",
+    "source": "extension/cases/deep_u2_s2_d5.fdulang",
+    "parent": "u2_s2_d3",
+    "u": 2,
+    "S": 2,
+    "d": 5,
+    "B": 2,
+    "source_sha256": "7f20f18e9ffb8771f2c541c50723afc9f14393e8848c213d351ae53362359aad",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "deep",
+    "id": "deep_u2_s3_d5",
+    "source": "extension/cases/deep_u2_s3_d5.fdulang",
+    "parent": "u2_s3_d3",
+    "u": 2,
+    "S": 3,
+    "d": 5,
+    "B": 2,
+    "source_sha256": "1b7fc2ff47b143dd28454895cc5c0df76e1f66460337610d97f5c8a9b8dade9d",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": true
+  },
+  {
+    "group": "deep",
+    "id": "deep_u2_s4_d5",
+    "source": "extension/cases/deep_u2_s4_d5.fdulang",
+    "parent": "u2_s4_d3",
+    "u": 2,
+    "S": 4,
+    "d": 5,
+    "B": 2,
+    "source_sha256": "96f03f2562f89bf3ce078486daf6881f9ac943445347ded1990d9f7cae1b832e",
+    "inputs": [
+      "0",
+      "1",
+      "2"
+    ],
+    "reachable": false
+  },
+  {
+    "group": "fan02",
+    "id": "fan02",
+    "source": "extension/cases/fan02.fdulang",
+    "parent": "",
+    "u": 0,
+    "S": 4,
+    "d": 3,
+    "B": 2,
+    "source_sha256": "d1ef8bc0b15c1e65b1599afed26c341dfb0c2e5570056de95c4923e0424e5883",
+    "inputs": [
+      ""
+    ],
+    "reachable": false
+  },
+  {
+    "group": "fan04",
+    "id": "fan04",
+    "source": "extension/cases/fan04.fdulang",
+    "parent": "",
+    "u": 0,
+    "S": 4,
+    "d": 3,
+    "B": 4,
+    "source_sha256": "cdbfb781c3f46e4af920b26ce0402b0844813387a1cc52d37435c7e9d170b3fe",
+    "inputs": [
+      ""
+    ],
+    "reachable": false
+  },
+  {
+    "group": "fan08",
+    "id": "fan08",
+    "source": "extension/cases/fan08.fdulang",
+    "parent": "",
+    "u": 0,
+    "S": 4,
+    "d": 3,
+    "B": 8,
+    "source_sha256": "52573b9eb7896d9bed3298c01f9ce5b29d8884cfbd703e3eb6f13658d6e9138a",
+    "inputs": [
+      ""
+    ],
+    "reachable": false
+  },
+  {
+    "group": "fan16",
+    "id": "fan16",
+    "source": "extension/cases/fan16.fdulang",
+    "parent": "",
+    "u": 0,
+    "S": 4,
+    "d": 3,
+    "B": 16,
+    "source_sha256": "2f9c03a395855e925b4c075105be68b2ecfd90b12d2de108fcd7a560783ba224",
+    "inputs": [
+      ""
+    ],
+    "reachable": false
+  }
+]
