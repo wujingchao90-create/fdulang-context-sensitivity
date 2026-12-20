@@ -1,0 +1,26 @@
+# Local course checkout, reconstructed sources, builds and fresh measurements
+/vendor/
+/fdupa-lab-2026/
+/tmp/
+/runs/
+/build/
+/cmake-build-*/
+/report_v4/figures/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+._*
+.idea/
+.vscode/
+.env
+.env.*
+.netrc
+.npmrc
+.ssh/
+*.pem
+*.p12
+*.key
+*.zip
+*.pdf
